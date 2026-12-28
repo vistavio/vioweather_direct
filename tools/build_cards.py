@@ -12,12 +12,13 @@ ART = APP + "hava durumu ikonları/day/"
 HERE = os.path.dirname(os.path.abspath(__file__))
 os.makedirs("_onizleme", exist_ok=True)
 
-# The page's Google Play button text, the card's call to action.
+# The card's call to action. No store named: it fits every phone, and there is
+# no App Store page yet (the page itself says "coming soon" to iPhones).
 BTN = {
-    "tr": "Google Play'den indir", "en": "Get it on Google Play", "de": "Bei Google Play laden",
-    "fr": "Disponible sur Google Play", "zh": "在 Google Play 下载", "es": "Disponible en Google Play",
-    "it": "Disponibile su Google Play", "ru": "Скачать в Google Play", "ja": "Google Play で手に入れよう",
-    "ko": "Google Play에서 받기", "pl": "Pobierz z Google Play",
+    "tr": "Ücretsiz indir", "en": "Download free", "de": "Kostenlos laden",
+    "fr": "Télécharger gratuitement", "zh": "免费下载", "es": "Descargar gratis",
+    "it": "Scarica gratis", "ru": "Скачать бесплатно", "ja": "無料でダウンロード",
+    "ko": "무료 다운로드", "pl": "Pobierz za darmo",
 }
 # WhatsApp mockup only: a friend's message.
 MSG = {"tr": ("Bu uygulamayı dene, çok iyi!", "Ayşe"), "en": ("Try this app, it's great!", "Emma")}
